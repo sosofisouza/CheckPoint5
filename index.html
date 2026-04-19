@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkpoint Project</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Noto+Serif:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/navbar.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/integrantes.css" />
+    <link rel="stylesheet" href="css/pokemons.css" />
+    <link rel="stylesheet" href="css/modal.css" />
+    <link rel="stylesheet" href="css/cartas.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+  </head>
+  <body>
+
+    <!-- ========== NAVBAR ========== -->
+    <header id="navbar">
+      <nav class="nav__container">
+        <div class="nav__logo"></div>
+        <ul class="nav__menu">
+          <li class="nav__item"><a class="nav__link" href="#inicio"></a></li>
+          <li class="nav__item"><a class="nav__link" href="#integrantes"></a></li>
+          <li class="nav__item"><a class="nav__link" href="#pokemons"></a></li>
+          <li class="nav__item"><a class="nav__link" href="#cartas"></a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+
+      <!-- ========== SESSÃO 1 - INÍCIO / HERO ========== -->
+      <section id="inicio" class="hero">
+        <div class="hero__bg hero__bg--before"></div>
+        <div class="hero__bg hero__bg--after"></div>
+        <div class="hero__content">
+          <h1 class="hero__title"></h1>
+          <a class="hero__btn" href="#integrantes"></a>
+        </div>
+      </section>
+
+      <!-- ========== SESSÃO 2 - INTEGRANTES ========== -->
+      <section id="integrantes" class="integrantes">
+        <div class="integrantes__container">
+          <h2 class="integrantes__title"></h2>
+          <div class="integrantes__box">
+            <ul class="integrantes__list">
+              <li class="integrantes__item">
+                <span class="integrantes__arrow"></span>
+                <span class="integrantes__name"></span>
+              </li>
+              <li class="integrantes__item">
+                <span class="integrantes__arrow"></span>
+                <span class="integrantes__name"></span>
+              </li>
+              <li class="integrantes__item">
+                <span class="integrantes__arrow"></span>
+                <span class="integrantes__name"></span>
+              </li>
+              <li class="integrantes__item">
+                <span class="integrantes__arrow"></span>
+                <span class="integrantes__name"></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== SESSÃO 3 - POKÉMONS ========== -->
+      <section id="pokemons" class="pokemons">
+        <div class="pokemons__container">
+
+          <!-- Filtros -->
+          <aside class="pokemons__filters">
+            <h2 class="pokemons__title"></h2>
+            <ul class="filters__list">
+              <li class="filters__item filters__item--active">
+                <span class="filters__arrow"></span>
+                <button class="filters__btn" data-type="todos"></button>
+              </li>
+              <li class="filters__item">
+                <span class="filters__arrow"></span>
+                <button class="filters__btn" data-type="agua"></button>
+              </li>
+              <li class="filters__item">
+                <span class="filters__arrow"></span>
+                <button class="filters__btn" data-type="fogo"></button>
+              </li>
+              <li class="filters__item">
+                <span class="filters__arrow"></span>
+                <button class="filters__btn" data-type="planta"></button>
+              </li>
+              <li class="filters__item">
+                <span class="filters__arrow"></span>
+                <button class="filters__btn" data-type="eletrico"></button>
+              </li>
+              <li class="filters__item">
+                <span class="filters__arrow"></span>
+                <button class="filters__btn" data-type="gelo"></button>
+              </li>
+            </ul>
+          </aside>
+
+          <!-- Grid de Pokémons -->
+          <div class="pokemons__grid" id="pokemons-grid">
+            <!-- Cards gerados via JS -->
+            <div class="pokemon__card" data-type="" data-id="">
+              <img class="pokemon__img" src="" alt="" />
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ========== MODAL - POKÉMON ========== -->
+      <div id="pokemon-modal" class="modal" aria-hidden="true">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+          <button class="modal__close"></button>
+          <h3 class="modal__name"></h3>
+          <div class="modal__info">
+            <div class="modal__info-left">
+              <p class="modal__altura"></p>
+              <p class="modal__categoria"></p>
+              <p class="modal__tipo"></p>
+            </div>
+            <div class="modal__info-right">
+              <p class="modal__peso"></p>
+              <p class="modal__habilidades"></p>
+              <p class="modal__fraqueza"></p>
+            </div>
+          </div>
+          <div class="modal__evolucoes">
+            <div class="modal__evolucao">
+              <img class="modal__evolucao-img" src="" alt="" />
+            </div>
+            <span class="modal__evolucao-seta"></span>
+            <div class="modal__evolucao">
+              <img class="modal__evolucao-img" src="" alt="" />
+            </div>
+            <span class="modal__evolucao-seta"></span>
+            <div class="modal__evolucao">
+              <img class="modal__evolucao-img" src="" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ========== SESSÃO 4 - CARTAS ========== -->
+      <section id="cartas" class="cartas">
+        <div class="cartas__container">
+
+          <!-- Formulário -->
+          <div class="cartas__form-wrapper">
+            <h2 class="cartas__title"></h2>
+            <div class="cartas__form">
+
+              <div class="form__group">
+                <label class="form__label" for="carta-nome"></label>
+                <input class="form__input" type="text" id="carta-nome" name="carta-nome" />
+              </div>
+
+              <div class="form__group">
+                <label class="form__label" for="carta-vida"></label>
+                <input class="form__input" type="number" id="carta-vida" name="carta-vida" />
+              </div>
+
+              <div class="form__group">
+                <label class="form__label" for="carta-pokemon"></label>
+                <select class="form__select" id="carta-pokemon" name="carta-pokemon">
+                  <option value=""></option>
+                </select>
+              </div>
+
+              <div class="form__group">
+                <label class="form__label" for="carta-ataque"></label>
+                <input class="form__input" type="text" id="carta-ataque" name="carta-ataque" />
+              </div>
+
+              <div class="form__group">
+                <label class="form__label" for="carta-categoria"></label>
+                <select class="form__select" id="carta-categoria" name="carta-categoria">
+                  <option value=""></option>
+                </select>
+              </div>
+
+              <div class="form__group">
+                <label class="form__label" for="carta-resistencia"></label>
+                <input class="form__input" type="text" id="carta-resistencia" name="carta-resistencia" />
+              </div>
+
+              <button class="cartas__btn" id="btn-enviar"></button>
+            </div>
+          </div>
+
+          <!-- Preview da Carta -->
+          <div class="carta__preview" id="carta-preview">
+            <div class="carta__inner">
+              <div class="carta__header">
+                <span class="carta__preview-nome"></span>
+                <span class="carta__preview-vida"></span>
+              </div>
+              <div class="carta__image-area">
+                <img class="carta__preview-img" src="" alt="" />
+              </div>
+              <div class="carta__body">
+                <p class="carta__preview-categoria"></p>
+                <p class="carta__preview-ataque"></p>
+                <p class="carta__preview-resistencia"></p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ========== SESSÃO 5 - FOOTER ========== -->
+    <footer id="footer" class="footer">
+      <div class="footer__banner">
+        <img class="footer__banner-img" src="" alt="" />
+      </div>
+      <div class="footer__bottom">
+        <h2 class="footer__title"></h2>
+        <div class="footer__info">
+          <div class="footer__col">
+            <p class="footer__text"></p>
+            <p class="footer__text"></p>
+            <p class="footer__text"></p>
+          </div>
+          <div class="footer__col">
+            <p class="footer__text"></p>
+            <p class="footer__text"></p>
+            <p class="footer__text"></p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="js/data.js"></script>
+    <script src="js/pokemons.js"></script>
+    <script src="js/modal.js"></script>
+    <script src="js/cartas.js"></script>
+    <script src="js/main.js"></script>
+
+  </body>
+</html>

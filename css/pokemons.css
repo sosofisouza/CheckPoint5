@@ -1,0 +1,58 @@
+/* =====================
+   SESSÃO 3 - POKÉMONS
+   ===================== */
+
+#pokemons {
+}
+
+.pokemons {
+}
+
+.pokemons__container {
+}
+
+.pokemons__title {
+}
+
+/* --- Filtros --- */
+
+.pokemons__filters {
+}
+
+.filters__list {
+}
+
+.filters__item {
+}
+
+.filters__item--active {
+}
+
+.filters__arrow {
+}
+
+.filters__item--active .filters__arrow {
+}
+
+.filters__btn {
+}
+
+.filters__btn:hover {
+}
+
+/* --- Grid --- */
+
+#pokemons-grid {
+}
+
+.pokemons__grid {
+}
+
+.pokemon__card {
+}
+
+.pokemon__card:hover {
+}
+
+.pokemon__img {
+}

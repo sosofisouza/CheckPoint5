@@ -1,0 +1,32 @@
+/* =====================
+   GLOBAL - VARIÁVEIS E BASE
+   ===================== */
+
+:root {
+  /* Cores */
+  --color-white: #fbf6f3;
+  --color-blue: #6d86dd;
+  --color-blue-dark: #27a3ff;
+  --color-blue-light: #e4ffff;
+  --color-btn-card: #7caac9;
+  --color-btn-card-hover: #5881ae;
+
+  /* Fontes */
+  --font-title: 'Press Start 2P', cursive;
+  --font-body: 'Noto Serif', serif;
+
+  /* Tamanhos de fonte */
+  --fs-hero-title: 3.1rem;
+  --fs-section-title: 3.3rem;
+  --fs-subtitle: 2.6rem;
+
+  /* Espaçamentos */
+  --hero-title-line-height: 1.3rem;
+  --subtitle-letter-spacing: -2px;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-white);
+  color: #000;
+}

@@ -1,0 +1,69 @@
+/* =====================
+   MODAL - POKÉMON
+   ===================== */
+
+#pokemon-modal {
+}
+
+.modal {
+}
+
+.modal[aria-hidden="true"] {
+}
+
+.modal[aria-hidden="false"] {
+}
+
+.modal__overlay {
+}
+
+.modal__content {
+}
+
+.modal__close {
+}
+
+.modal__close:hover {
+}
+
+.modal__name {
+}
+
+.modal__info {
+}
+
+.modal__info-left {
+}
+
+.modal__info-right {
+}
+
+.modal__altura {
+}
+
+.modal__categoria {
+}
+
+.modal__tipo {
+}
+
+.modal__peso {
+}
+
+.modal__habilidades {
+}
+
+.modal__fraqueza {
+}
+
+.modal__evolucoes {
+}
+
+.modal__evolucao {
+}
+
+.modal__evolucao-img {
+}
+
+.modal__evolucao-seta {
+}
